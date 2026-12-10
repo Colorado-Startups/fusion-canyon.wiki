@@ -50,3 +50,12 @@ flowchart LR
 | `P3` | `Ideas` | [`#8`, `#9`, `#23` to `#26`](https://github.com/Colorado-Startups/fusion-canyon/issues) | Comparison pop re-verify, map sites, doc backlog |
 | `P0`/`P1` | `Done` | [`#41`](https://github.com/Colorado-Startups/fusion-canyon/issues/41) / [`#43`](https://github.com/Colorado-Startups/fusion-canyon/pull/43) / [`#44`](https://github.com/Colorado-Startups/fusion-canyon/pull/44) / [`#42`](https://github.com/Colorado-Startups/fusion-canyon/pull/42) | Live `fusioncanyon.co` Astro 7 + `/mcp` + `/media/*` + `cs-regions.json` sync |
 | Board | Live | [`Project #8`](https://github.com/orgs/Colorado-Startups/projects/8) | Complete prioritized backlog |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Fusion Canyon` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #8`](https://github.com/orgs/Colorado-Startups/projects/8) |
+| Co-Brand & Site | `fusioncanyon.co` synchronized with `/regions/fusion-canyon/` | [Issues](https://github.com/Colorado-Startups/fusion-canyon/issues) |
