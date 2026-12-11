@@ -5,7 +5,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF2E8","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  SRC["02_substance/ + site_spec.md<br/>data/cs-regions.json"] --> ASTRO["Astro 7 (`f9d0c0a`)<br/>7 routes · 13-site GeoJSON"]
+  SRC["02_substance/ + site_spec.md<br/>data/cs-regions.json"] --> ASTRO["Astro 7 (`5e09e23`)<br/>7 routes · 13-site GeoJSON"]
   CS["coloradostartups.org<br/>daily sync-cs-data"] -.-> SRC
   ASTRO --> CF["Cloudflare Workers<br/>/mcp (11 tools) · /media/*"]
   CF --> FC["fusioncanyon.co (HTTP 200)<br/>#3 of 6 Regions · 98 sq mi"]
@@ -31,7 +31,7 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FFF2E8","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  F["Features & Improvements"] --> B["Project #8<br/>4 Next · 3 Ideas · Done"]
+  F["Features & Improvements"] --> B["Project #8<br/>4 Next · 3 Ideas · 53 Done"]
   E["Bugs, Errors & Quick Fixes"] --> I["GitHub Issues<br/>6 Open (P1 to P3) · Closed"]
 ```
 
@@ -46,7 +46,7 @@ flowchart LR
 | `5` | `P3` | `Ideas` | Automate `sync-cs-data.yml` PRs | Open automated sync PR on upstream `regions.json` diff |
 | `6` | `P3` | `Ideas` | Greeley innovation sites | Add sourced UNC & Weld County sites to `/map/` + `/directory/` |
 | `7` | `P3` | `Ideas` | Pin Marvel Fusion Fort Collins | Add street pin once publicly listed |
-| `Done` | `Shipped` | `Done` | [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47), [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46), [`#43`](https://github.com/Colorado-Startups/fusion-canyon/pull/43), [`#42`](https://github.com/Colorado-Startups/fusion-canyon/pull/42) | Visual docs cleanup, `98 sq mi` Greeley loop, Astro 7 launch, `sync-cs-data` |
+| `Done` | `Shipped` | `Done` | [`#49`](https://github.com/Colorado-Startups/fusion-canyon/pull/49), [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47), [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46), [`#43`](https://github.com/Colorado-Startups/fusion-canyon/pull/43), [`#42`](https://github.com/Colorado-Startups/fusion-canyon/pull/42) | `6`-region sync, visual docs cleanup, `98 sq mi` Greeley loop, Astro 7 launch, `sync-cs-data` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/fusion-canyon/issues) (Bugs, Errors & Quick Fixes, Ordered)
 
