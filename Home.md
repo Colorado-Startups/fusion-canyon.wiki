@@ -8,7 +8,7 @@ flowchart LR
   SRC["02_substance/ + site_spec.md<br/>data/cs-regions.json"] --> ASTRO["Astro 7 (`5e09e23`)<br/>7 routes · 13-site GeoJSON"]
   CS["coloradostartups.org<br/>daily sync-cs-data"] -.-> SRC
   ASTRO --> CF["Cloudflare Workers<br/>/mcp (11 tools) · /media/*"]
-  CF --> FC["fusioncanyon.co (HTTP 200)<br/>#3 of 6 Regions · 98 sq mi"]
+  CF --> FC["fusioncanyon.co (HTTP 200)<br/>#4 of 6 Regions · 98 sq mi"]
 ```
 
 [![Fusion Canyon 98 sq mi loop map](https://coloradostartups.org/maps/fusion-canyon.svg)](https://fusioncanyon.co/map/)
@@ -20,7 +20,7 @@ flowchart LR
 | Live site & cost | [`fusioncanyon.co`](https://fusioncanyon.co) (`HTTP 200`, `7` routes, `$0` Free Cloudflare Worker) | [`site_spec.md`](https://github.com/Colorado-Startups/fusion-canyon/blob/main/00_project_system/site_spec.md) |
 | Footprint & loop | `98 sq mi` (`1.03x` SV, `24.9 mi` span, `8` roads: `US-287 · CO-14 · I-25 · CO-392 · CO-257 · US-34 Bus · US-85 · US-34`) | [`website#254`](https://github.com/Colorado-Startups/website/pull/254) · [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46) |
 | Cities & Census | Core: `Fort Collins`, `Loveland`, `Windsor`, `Greeley` (`387,699`) · `+6` nearby (`460,937`) | [`sources_2026-09-22.md`](https://github.com/Colorado-Startups/fusion-canyon/blob/main/02_substance/sources_2026-09-22.md) |
-| Region Games (`#3 of 6`) | `3` Startups · `1` Investor · `0` Events · `34` Resources (`38` score) | [`data/cs-regions.json`](https://github.com/Colorado-Startups/fusion-canyon/blob/main/data/cs-regions.json) |
+| Region Games (`#4 of 6`, `2026-12-14`) | `3` Startups · `1` Investor · `0` Events · `34` Resources (`38` score) · `2` Sponsors · `2` Mentors | [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | Brand & Attribution | `"Build for fusion."` · Alpenglow (`#FF9B5A`/`#9A4901`) on Navy (`#001970`) · Joint Colorado Startups & Colorado Compute | [Connector](https://coloradostartups.org/get-involved/fusion-canyon-connector/) |
 | Sources & Gates | `CSU ALEPH`, `ATLAS`, `DOE RISE`, `Marvel Fusion`, `PRPA Rawhide` · `voice_lint.py` (`0 FAIL, 0 WARN`) | [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47) |
 | DNS & Security | DNSSEC **Active** (`DS 2371`, `ad` `RRSIG`, [`#40`](https://github.com/Colorado-Startups/fusion-canyon/issues/40) closed) · Null MX, SPF `-all`, DMARC `reject`, Null DKIM | Cloudflare Free zone |
