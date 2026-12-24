@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/fusion-canyon-512.png" alt="Fusion Canyon crest: a phoenix" width="88">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/fusion-canyon-512.png" alt="Fusion Canyon crest: a phoenix" width="88">
 
 # Fusion Canyon Wiki
 
@@ -21,7 +21,7 @@ flowchart LR
 | Footprint & loop | `98 sq mi` (`1.03x` SV, `24.9 mi` span, `8` roads: `US-287 · CO-14 · I-25 · CO-392 · CO-257 · US-34 Bus · US-85 · US-34`) | [`website#254`](https://github.com/Colorado-Startups/website/pull/254) · [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46) |
 | Cities & Census | Core: `Fort Collins`, `Loveland`, `Windsor`, `Greeley` (`387,699`) · `+6` nearby (`460,937`) | [`sources_2026-09-22.md`](https://github.com/Colorado-Startups/fusion-canyon/blob/main/02_substance/sources_2026-09-22.md) |
 | Region Games (`#4 of 6`, `2026-12-14`) | `3` Startups · `1` Investor · `0` Events · `34` Resources (`38` score) · `2` Sponsors · `2` Mentors | [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
-| Brand & Attribution | `"Build for fusion."` · Alpenglow (`#FF9B5A`/`#9A4901`) on Navy (`#001970`) · Joint Colorado Startups & Colorado Compute | [Connector](https://coloradostartups.org/get-involved/fusion-canyon-connector/) |
+| Brand & Attribution | `"Build for fusion."` · `Brand v5.10.0` (Decision 147 Hero Agents) · Alpenglow (`#FF9B5A`/`#9A4901`) on Navy (`#001970`) · Joint Colorado Startups & Colorado Compute | [Connector](https://coloradostartups.org/get-involved/fusion-canyon-connector/) |
 | Sources & Gates | `CSU ALEPH`, `ATLAS`, `DOE RISE`, `Marvel Fusion`, `PRPA Rawhide` · `voice_lint.py` (`0 FAIL, 0 WARN`) | [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47) |
 | DNS & Security | DNSSEC **Active** (`DS 2371`, `ad` `RRSIG`, [`#40`](https://github.com/Colorado-Startups/fusion-canyon/issues/40) closed) · Null MX, SPF `-all`, DMARC `reject`, Null DKIM | Cloudflare Free zone |
 | AI & MCP | [`/mcp`](https://fusioncanyon.co/mcp) (`11` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | [`site/src/worker.ts`](https://github.com/Colorado-Startups/fusion-canyon/blob/main/site/src/worker.ts) |
@@ -46,7 +46,7 @@ flowchart LR
 | `5` | `P3` | `Ideas` | Automate `sync-cs-data.yml` PRs | Open automated sync PR on upstream `regions.json` diff |
 | `6` | `P3` | `Ideas` | Greeley innovation sites | Add sourced UNC & Weld County sites to `/map/` + `/directory/` |
 | `7` | `P3` | `Ideas` | Pin Marvel Fusion Fort Collins | Add street pin once publicly listed |
-| `Done` | `Shipped` | `Done` | [`#49`](https://github.com/Colorado-Startups/fusion-canyon/pull/49), [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47), [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46), [`#43`](https://github.com/Colorado-Startups/fusion-canyon/pull/43), [`#42`](https://github.com/Colorado-Startups/fusion-canyon/pull/42) | `6`-region sync, visual docs cleanup, `98 sq mi` Greeley loop, Astro 7 launch, `sync-cs-data` |
+| `Done` | `Shipped` | `Done` | [`#59`](https://github.com/Colorado-Startups/fusion-canyon/pull/59), [`#49`](https://github.com/Colorado-Startups/fusion-canyon/pull/49), [`#47`](https://github.com/Colorado-Startups/fusion-canyon/pull/47), [`#46`](https://github.com/Colorado-Startups/fusion-canyon/pull/46), [`#43`](https://github.com/Colorado-Startups/fusion-canyon/pull/43), [`#42`](https://github.com/Colorado-Startups/fusion-canyon/pull/42) | Hero Agents rename (`brand@v5.10.0`, Decision 147, `fusion-canyon-site` redeployed from `website@94fa1658`, `2026-12-24`), `6`-region sync, visual docs cleanup, `98 sq mi` Greeley loop, Astro 7 launch, `sync-cs-data` |
 
 ## 🐛 [GitHub Issues](https://github.com/Colorado-Startups/fusion-canyon/issues) (Bugs, Errors & Quick Fixes, Ordered)
 
